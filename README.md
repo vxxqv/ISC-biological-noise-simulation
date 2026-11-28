@@ -8,7 +8,7 @@ Start with the [deterministic baseline](Ordinary%20differential%20equation%20bas
 
 ## Run locally
 
-Install NumPy, SciPy, and Matplotlib with `python -m pip install numpy scipy matplotlib`. Run the baseline with `python "Ordinary differential equation baseline simulation.py"`. The other two scripts contain the noise comparison and plotting examples.
+Install NumPy, SciPy, and Matplotlib with `python -m pip install numpy scipy matplotlib`. Run the baseline with `python "Ordinary differential equation baseline simulation.py"`. Run `python "Biological noise simulation.py"` for a noisy example. To generate the plots, run `python "Plotting noise measurements.py"` and enter an average and three trial scores for each protein.
 
 ## License
 

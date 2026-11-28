@@ -1,5 +1,5 @@
 import numpy as np
-from scipy.integrate import odeint
+from scipy.integrate import odeint, trapezoid
 
 
 def isc_system(y, t):
@@ -29,6 +29,6 @@ total_time = 30.0
 proteins = ["p-INSR", "p-IRS1", "PIK3CA", "p-AKT1"]
 
 for i, name in enumerate(proteins):
-    auc = np.trapz(trajectories[:, i], time_points)
+    auc = trapezoid(trajectories[:, i], time_points)
     normalized_pas = auc / total_time
     print(f"{name} PAS: {normalized_pas:.4f}")
